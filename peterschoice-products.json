@@ -283,22 +283,6 @@
     "desc_zh": ""
   },
   {
-    "id": 21,
-    "brand": "Vigier",
-    "model": "Excalibur Supra \"Rock Art\"",
-    "category": "electric",
-    "condition": "used",
-    "grade": "S",
-    "case": "gig_bag",
-    "price": 125000,
-    "status": "available",
-    "folder": "Vigier Excalibur Supra \"Rock Art\" - 125,000",
-    "images": 17,
-    "desc_en": "",
-    "desc_th": "",
-    "desc_zh": ""
-  },
-  {
     "id": 22,
     "brand": "Ibanez",
     "model": "RBM2NT",
