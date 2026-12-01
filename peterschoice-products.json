@@ -283,22 +283,6 @@
     "desc_zh": ""
   },
   {
-    "id": 22,
-    "brand": "Ibanez",
-    "model": "RBM2NT",
-    "category": "electric",
-    "condition": "used",
-    "grade": "A",
-    "case": "hard_case",
-    "price": 329000,
-    "status": "available",
-    "folder": "Ibanez RBM2NT - 329,000",
-    "images": 11,
-    "desc_en": "",
-    "desc_th": "",
-    "desc_zh": ""
-  },
-  {
     "id": 23,
     "brand": "Ibanez",
     "model": "TSV808",
