@@ -140,22 +140,6 @@
     "desc_zh": ""
   },
   {
-    "id": 12,
-    "brand": "Gibson",
-    "model": "Custom Shop '59 Les Paul Standard (R9) Murphy Lab",
-    "category": "electric",
-    "condition": "used",
-    "grade": "S",
-    "case": "hard_case",
-    "price": 309000,
-    "status": "available",
-    "folder": "Gibson Custom Shop '59 Les Paul Standard (R9) Murphy Lab  - 309,000",
-    "images": 25,
-    "desc_en": "",
-    "desc_th": "",
-    "desc_zh": ""
-  },
-  {
     "id": 13,
     "brand": "Gibson",
     "model": "Songmaker DSR",
